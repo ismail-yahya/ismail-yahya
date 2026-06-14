@@ -4,6 +4,8 @@ import { Inter, Playfair_Display, JetBrains_Mono } from 'next/font/google';
 
 import type { Metadata } from 'next';
 
+import Footer from '@/components/layout/Footer';
+import Navbar from '@/components/layout/Navbar';
 import ThemeProvider from '@/components/layout/ThemeProvider';
 import '@/styles/globals.css';
 
@@ -42,7 +44,9 @@ export default function RootLayout({
         className={`${inter.variable} ${playfair.variable} ${jetbrainsMono.variable} font-sans antialiased`}
       >
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
+          <Navbar />
           {children}
+          <Footer />
         </ThemeProvider>
       </body>
     </html>

@@ -1,4 +1,5 @@
-// 'use client' required because: ThemeProvider from next-themes uses React context and client state to handle theme toggling and persistence.
+'use client';
+// Justification: ThemeProvider from next-themes uses React Context which is a client-only feature.
 import * as React from 'react';
 
 import { ThemeProvider as NextThemesProvider } from 'next-themes';
