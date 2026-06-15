@@ -22,14 +22,9 @@ export interface Post {
   content: string;
 }
 
-export const PROFICIENCY_LEVELS = ['beginner', 'intermediate', 'advanced'] as const;
-export type ProficiencyLevel = (typeof PROFICIENCY_LEVELS)[number];
-
 export interface Skill {
   name: string;
   category: string;
-  yearsOfUse: number;
-  proficiencyLevel: ProficiencyLevel;
 }
 
 export interface Certification {

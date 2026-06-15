@@ -16,7 +16,7 @@ export default function Footer(): React.JSX.Element {
             href="https://github.com/ismail-yahya"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-accent transition-colors"
+            className="hover:text-accent transition-colors focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none rounded px-1"
           >
             GitHub
           </a>
@@ -24,11 +24,14 @@ export default function Footer(): React.JSX.Element {
             href="https://linkedin.com/in/ismail-yahya"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-accent transition-colors"
+            className="hover:text-accent transition-colors focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none rounded px-1"
           >
             LinkedIn
           </a>
-          <a href="mailto:ismailyahyayos@gmail.com" className="hover:text-accent transition-colors">
+          <a
+            href="mailto:ismailyahyayos@gmail.com"
+            className="hover:text-accent transition-colors focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none rounded px-1"
+          >
             Email
           </a>
         </div>

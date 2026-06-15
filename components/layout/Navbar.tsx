@@ -17,7 +17,7 @@ export default function Navbar(): React.JSX.Element {
     <nav className="fixed top-6 left-1/2 -translate-x-1/2 z-50 flex items-center gap-6 px-6 py-2 rounded-full border border-border bg-bg-primary/80 backdrop-blur-md shadow-lg max-w-lg w-auto transition-all">
       <Link
         href="/"
-        className="font-serif font-bold text-accent hover:opacity-80 transition-opacity"
+        className="font-serif font-bold text-accent hover:opacity-80 transition-opacity focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none rounded px-1"
       >
         IY
       </Link>
@@ -27,7 +27,7 @@ export default function Navbar(): React.JSX.Element {
           <Link
             key={item.href}
             href={item.href}
-            className="text-text-secondary hover:text-accent transition-colors"
+            className="text-text-secondary hover:text-accent transition-colors focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none rounded px-1"
           >
             {item.label}
           </Link>

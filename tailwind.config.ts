@@ -28,6 +28,7 @@ const config: Config = {
         sans: ['var(--font-sans)', 'sans-serif'],
         serif: ['var(--font-serif)', 'serif'],
         mono: ['var(--font-mono)', 'monospace'],
+        pixel: ['var(--font-pixel)', 'monospace'],
       },
     },
   },
