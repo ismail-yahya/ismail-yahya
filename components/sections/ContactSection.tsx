@@ -4,6 +4,7 @@
 
 import * as React from 'react';
 
+import CVSelector from '@/components/ui/CVSelector';
 import SectionHeading from '@/components/ui/SectionHeading';
 
 interface ContactSectionProps {
@@ -88,15 +89,14 @@ export default function ContactSection({ className = '' }: ContactSectionProps):
         </div>
 
         <div className="mt-2">
-          <a
-            href="/cv.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            download
-            className="inline-flex items-center justify-center rounded border border-border bg-transparent px-6 py-3 text-xs font-semibold font-mono text-text-primary hover:bg-[#0c0c0b] focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-colors duration-200"
-          >
-            &gt; DOWNLOAD_CV_DOCUMENT
-          </a>
+          <CVSelector>
+            <button
+              type="button"
+              className="inline-flex items-center justify-center rounded border border-border bg-transparent px-6 py-3 text-xs font-semibold font-mono text-text-primary hover:bg-[#0c0c0b] focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-colors duration-200"
+            >
+              &gt; DOWNLOAD_CV_DOCUMENT
+            </button>
+          </CVSelector>
         </div>
       </div>
     </section>

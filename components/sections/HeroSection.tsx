@@ -1,6 +1,7 @@
 import * as React from 'react';
 
 import AsciiHeading from '@/components/ui/AsciiHeading';
+import CVSelector from '@/components/ui/CVSelector';
 import TerminalWindow from '@/components/ui/TerminalWindow';
 
 interface HeroSectionProps {
@@ -49,16 +50,15 @@ export default function HeroSection({ className = '' }: HeroSectionProps): React
               View My Work
             </a>
 
-            {/* Secondary CTA: download CV */}
-            <a
-              href="/cv.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              download
-              className="inline-flex items-center justify-center rounded border border-border bg-transparent px-6 py-3 text-sm font-semibold text-text-primary hover:bg-bg-secondary focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-colors duration-200"
-            >
-              Download CV
-            </a>
+            {/* Secondary CTA: select & view CV */}
+            <CVSelector>
+              <button
+                type="button"
+                className="inline-flex items-center justify-center rounded border border-border bg-transparent px-6 py-3 text-sm font-semibold text-text-primary hover:bg-bg-secondary focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-colors duration-200"
+              >
+                Download CV
+              </button>
+            </CVSelector>
           </div>
         </div>
 

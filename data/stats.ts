@@ -2,27 +2,27 @@ import { type Stat } from '@/types';
 
 export const stats: Stat[] = [
   {
-    label: 'Experience',
-    value: '2+',
-    unit: 'Years',
+    label: 'Completed Projects',
+    value: '8+',
+    unit: 'Deployed',
     chartType: 'bar',
   },
   {
-    label: 'GitHub Contributions',
-    value: '500+',
-    unit: 'Commits',
+    label: 'API Endpoints',
+    value: '50+',
+    unit: 'Designed',
     chartType: 'grid',
   },
   {
-    label: 'Technologies',
-    value: '20+',
-    unit: 'Mastered',
+    label: 'Coursera & Google Certs',
+    value: '16',
+    unit: 'Earned',
     chartType: 'line',
   },
   {
-    label: 'Certifications',
-    value: '5+',
-    unit: 'Earned',
-    chartType: 'grid',
+    label: 'AI & ML Models',
+    value: '10+',
+    unit: 'Trained',
+    chartType: 'radial',
   },
 ];
