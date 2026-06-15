@@ -165,13 +165,13 @@
 
 **Includes:**
 
-- [ ] `next-seo` installed
-- [ ] `DefaultSEO` config added to `app/layout.tsx` with site title, description, and Open Graph defaults
-- [ ] `app/blog/[slug]/page.tsx` updated to generate per-post `<title>`, meta description, Open Graph tags, and JSON-LD `Article` schema from frontmatter
-- [ ] JSON-LD `Person` schema added to `app/page.tsx` (home page)
-- [ ] `app/og/route.tsx` implemented using `@vercel/og` to generate dynamic Open Graph images
-- [ ] `next-sitemap` configured and `postbuild` script verified to generate `sitemap.xml` and `robots.txt` on build
-- [ ] Canonical URLs set on all pages via `next-seo`
+- [x] Native Next.js 14 Metadata API used instead of `next-seo` (standard for App Router)
+- [x] Default metadata config added to `app/layout.tsx` with site title, description, and Open Graph defaults
+- [x] `app/blog/[slug]/page.tsx` updated to generate per-post `<title>`, meta description, Open Graph tags, and JSON-LD `TechArticle` schema from frontmatter
+- [x] JSON-LD `Person` schema added to `app/page.tsx` (home page)
+- [x] `app/og/route.tsx` implemented using `@vercel/og` (via `ImageResponse`) to generate dynamic Open Graph images
+- [x] `next-sitemap` configured and `postbuild` script verified to generate `sitemap.xml` and `robots.txt` on build
+- [x] Canonical URLs set on all pages via native Next.js Metadata API
 
 **Dependencies:** Milestones 5, 6
 
