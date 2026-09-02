@@ -45,7 +45,7 @@ export default function HeroSection({ className = '' }: HeroSectionProps): React
             {/* Primary CTA: scroll-to-projects */}
             <a
               href="#projects"
-              className="inline-flex items-center justify-center rounded bg-accent px-6 py-3 text-sm font-semibold text-[#F2EFEA] hover:bg-accent-hover focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-colors duration-200"
+              className="inline-flex items-center justify-center rounded bg-accent px-6 py-3 text-sm font-semibold text-white dark:text-[#dad7cd] hover:bg-accent-hover focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-colors duration-200"
             >
               View My Work
             </a>

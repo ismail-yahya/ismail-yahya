@@ -5,7 +5,6 @@ import * as React from 'react';
 
 const GRID_SIZE = 40;
 const DOT_COUNT = 35;
-const ACCENT_RGB = '249, 115, 22'; // matches --accent: #f97316
 
 type DotPhase = 'waiting' | 'fadein' | 'alive' | 'fadeout';
 
@@ -118,24 +117,27 @@ export default function GridDots(): React.JSX.Element {
     const drawDot = (dot: Dot): void => {
       if (dot.opacity <= 0) return;
 
+      const isDark = document.documentElement.classList.contains('dark');
+      const accentRgb = isDark ? '88, 129, 87' : '58, 90, 64';
+
       ctx.save();
       ctx.globalAlpha = dot.opacity;
 
       // Soft outer glow halo
       const glowR = dot.size * 6;
       const grad = ctx.createRadialGradient(dot.x, dot.y, 0, dot.x, dot.y, glowR);
-      grad.addColorStop(0, `rgba(${ACCENT_RGB}, 0.55)`);
-      grad.addColorStop(0.45, `rgba(${ACCENT_RGB}, 0.12)`);
-      grad.addColorStop(1, `rgba(${ACCENT_RGB}, 0)`);
+      grad.addColorStop(0, `rgba(${accentRgb}, 0.55)`);
+      grad.addColorStop(0.45, `rgba(${accentRgb}, 0.12)`);
+      grad.addColorStop(1, `rgba(${accentRgb}, 0)`);
       ctx.fillStyle = grad;
       ctx.beginPath();
       ctx.arc(dot.x, dot.y, glowR, 0, Math.PI * 2);
       ctx.fill();
 
       // Bright core
-      ctx.shadowColor = `rgba(${ACCENT_RGB}, 1)`;
+      ctx.shadowColor = `rgba(${accentRgb}, 1)`;
       ctx.shadowBlur = 10;
-      ctx.fillStyle = `rgba(${ACCENT_RGB}, 1)`;
+      ctx.fillStyle = `rgba(${accentRgb}, 1)`;
       ctx.beginPath();
       ctx.arc(dot.x, dot.y, dot.size, 0, Math.PI * 2);
       ctx.fill();

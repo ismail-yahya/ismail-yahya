@@ -3,28 +3,28 @@
 @tailwind utilities;
 
 :root {
-  /* Light Theme */
-  --bg-primary: #f7f4f0;
-  --bg-secondary: #efece8;
-  --text-primary: #1a1917;
-  --text-secondary: #6e6b64;
-  --accent: #f97316;
-  --accent-hover: #ea580c;
-  --border: #e1ddd5;
-  --grid-color: rgba(26, 25, 23, 0.07);
+  /* Light Theme - نفس نغمات الباقة الأصلية مع حفظ التباين */
+  --bg-primary: #f5f4f0; /* عاجي هادئ مستوحى من لون الحجر */
+  --bg-secondary: #dad7cd; /* ~Dust Grey: ألوانك الأصلية للحاويات */
+  --text-primary: #344e41; /* ~Pine Teal: نصوص رئيسية واضحة جداً */
+  --text-secondary: #3a5a40; /* ~Hunter Green: نصوص فرعية */
+  --accent: #3a5a40; /* زر داكن ووقور ومريح */
+  --accent-hover: #344e41; /* تفاعل داكن ثابت */
+  --border: #a3b18a; /* ~Dry Sage للحدود */
+  --grid-color: rgba(52, 78, 65, 0.07);
   --grid-size: 60px;
 }
 
 .dark {
-  /* Dark Theme */
-  --bg-primary: #111110;
-  --bg-secondary: #1e1e1c;
-  --text-primary: #f2efea;
-  --text-secondary: #a39f95;
-  --accent: #f97316;
-  --accent-hover: #fb923c;
-  --border: #2a2a28;
-  --grid-color: rgba(242, 239, 234, 0.04);
+  /* Dark Theme - نفس ألوانك الأصلية مدمجة مع خلفية فحمية دافئة */
+  --bg-primary: #181c19; /* أسود ترابي مطفأ يتماشى مع الغابة */
+  --bg-secondary: #222723; /* عمق صامت للبطاقات */
+  --text-primary: #dad7cd; /* ~Dust Grey: نصك الأصلي ناعم وغير متوهج */
+  --text-secondary: #a3b18a; /* ~Dry Sage: مريح جداً كنص ثانوي */
+  --accent: #588157; /* ~Fern: لون طبيعي وزاهٍ للأزرار في الظلام */
+  --accent-hover: #a3b18a; /* تفاعل أفتح قليلاً */
+  --border: rgba(163, 177, 138, 0.25);
+  --grid-color: rgba(218, 215, 205, 0.05);
   --grid-size: 60px;
 }
 

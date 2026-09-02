@@ -18,8 +18,8 @@ export function GET(request: NextRequest): Response {
           width: '100%',
           display: 'flex',
           flexDirection: 'column',
-          backgroundColor: '#111110',
-          border: '12px solid #1A1A19',
+          backgroundColor: '#181c19',
+          border: '12px solid #222723',
           padding: '60px 80px',
           boxSizing: 'border-box',
         }}
@@ -30,7 +30,7 @@ export function GET(request: NextRequest): Response {
             display: 'flex',
             alignItems: 'center',
             width: '100%',
-            borderBottom: '1px solid #2A2A29',
+            borderBottom: '1px solid #2e3830',
             paddingBottom: '24px',
           }}
         >
@@ -65,7 +65,7 @@ export function GET(request: NextRequest): Response {
               marginLeft: '20px',
               fontSize: '18px',
               fontFamily: 'monospace',
-              color: '#A39F95',
+              color: '#a3b18a',
             }}
           >
             ismail-yahya ~ cli
@@ -87,13 +87,13 @@ export function GET(request: NextRequest): Response {
               display: 'flex',
               fontSize: '22px',
               fontFamily: 'monospace',
-              color: '#A39F95',
+              color: '#a3b18a',
               marginBottom: '20px',
             }}
           >
-            <span style={{ color: '#F97316', marginRight: '10px' }}>ismail-yahya</span>
+            <span style={{ color: '#588157', marginRight: '10px' }}>ismail-yahya</span>
             <span style={{ color: '#555', marginRight: '10px' }}>$</span>
-            <span style={{ color: '#F7F4F0' }}>cat post.md</span>
+            <span style={{ color: '#dad7cd' }}>cat post.md</span>
           </div>
 
           {/* Dynamic Title */}
@@ -102,7 +102,7 @@ export function GET(request: NextRequest): Response {
               fontSize: '56px',
               fontWeight: 'bold',
               fontFamily: 'sans-serif',
-              color: '#F7F4F0',
+              color: '#dad7cd',
               lineHeight: '1.2',
               marginBottom: '20px',
               maxWidth: '1000px',
@@ -116,7 +116,7 @@ export function GET(request: NextRequest): Response {
             style={{
               fontSize: '24px',
               fontFamily: 'sans-serif',
-              color: '#A39F95',
+              color: '#a3b18a',
               lineHeight: '1.5',
               maxWidth: '900px',
             }}
@@ -131,7 +131,7 @@ export function GET(request: NextRequest): Response {
             display: 'flex',
             justifyContent: 'space-between',
             alignItems: 'center',
-            borderTop: '1px solid #2A2A29',
+            borderTop: '1px solid #2e3830',
             paddingTop: '24px',
             marginTop: 'auto',
             width: '100%',
@@ -141,7 +141,7 @@ export function GET(request: NextRequest): Response {
             style={{
               fontSize: '22px',
               fontFamily: 'monospace',
-              color: '#F97316',
+              color: '#588157',
               fontWeight: 'bold',
             }}
           >
@@ -151,7 +151,7 @@ export function GET(request: NextRequest): Response {
             style={{
               fontSize: '18px',
               fontFamily: 'monospace',
-              color: '#A39F95',
+              color: '#a3b18a',
               letterSpacing: '2px',
             }}
           >

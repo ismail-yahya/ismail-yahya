@@ -42,7 +42,7 @@ export default function AccordionItem({ question, answer }: AccordionItemProps):
           isOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
         }`}
       >
-        <div className="p-5 border-t border-border font-sans text-sm text-text-secondary leading-relaxed bg-[#0c0c0b]/20">
+        <div className="p-5 border-t border-border font-sans text-sm text-text-secondary leading-relaxed bg-bg-primary/50">
           {answer}
         </div>
       </div>

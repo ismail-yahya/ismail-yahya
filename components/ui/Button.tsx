@@ -18,7 +18,7 @@ export default function Button({
     'inline-flex items-center justify-center rounded font-medium transition-colors focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50';
 
   const variants = {
-    primary: 'bg-accent text-[#F2EFEA] hover:bg-accent-hover',
+    primary: 'bg-accent text-white dark:text-[#dad7cd] hover:bg-accent-hover',
     secondary: 'bg-bg-secondary text-text-primary hover:bg-border',
     outline: 'border border-border bg-transparent text-text-primary hover:bg-bg-secondary',
     ghost: 'bg-transparent text-text-secondary hover:bg-bg-secondary hover:text-text-primary',

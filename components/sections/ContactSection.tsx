@@ -50,13 +50,13 @@ export default function ContactSection({ className = '' }: ContactSectionProps):
         <div className="flex flex-col sm:flex-row items-center gap-3 w-full max-w-md mt-2">
           <a
             href={`mailto:${email}`}
-            className="w-full flex-grow p-3 rounded border border-border bg-[#0c0c0b] text-text-primary font-mono text-sm hover:text-accent hover:border-accent/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-all select-all truncate text-center sm:text-left"
+            className="w-full flex-grow p-3 rounded border border-border bg-bg-primary text-text-primary font-mono text-sm hover:text-accent hover:border-accent/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-all select-all truncate text-center sm:text-left"
           >
             {email}
           </a>
           <button
             onClick={copyEmail}
-            className="w-full sm:w-auto px-6 py-3 rounded bg-accent text-[#F2EFEA] font-semibold text-sm hover:bg-accent-hover focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-colors whitespace-nowrap"
+            className="w-full sm:w-auto px-6 py-3 rounded bg-accent text-white dark:text-[#dad7cd] font-semibold text-sm hover:bg-accent-hover focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-colors whitespace-nowrap"
           >
             {copied ? 'Copied!' : 'Copy Email'}
           </button>
@@ -92,7 +92,7 @@ export default function ContactSection({ className = '' }: ContactSectionProps):
           <CVSelector>
             <button
               type="button"
-              className="inline-flex items-center justify-center rounded border border-border bg-transparent px-6 py-3 text-xs font-semibold font-mono text-text-primary hover:bg-[#0c0c0b] focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-colors duration-200"
+              className="inline-flex items-center justify-center rounded border border-border bg-transparent px-6 py-3 text-xs font-semibold font-mono text-text-primary hover:bg-bg-primary focus-visible:ring-2 focus-visible:ring-accent focus-visible:outline-none transition-colors duration-200"
             >
               &gt; DOWNLOAD_CV_DOCUMENT
             </button>

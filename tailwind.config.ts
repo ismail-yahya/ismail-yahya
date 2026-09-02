@@ -23,6 +23,11 @@ const config: Config = {
           hover: 'var(--accent-hover)',
         },
         border: 'var(--border)',
+        dustGrey: '#dad7cd',
+        drySage: '#a3b18a',
+        fern: '#588157',
+        hunterGreen: '#3a5a40',
+        pineTeal: '#344e41',
       },
       fontFamily: {
         sans: ['var(--font-sans)', 'sans-serif'],
