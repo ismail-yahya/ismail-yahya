@@ -35,6 +35,18 @@ const config: Config = {
         mono: ['var(--font-mono)', 'monospace'],
         pixel: ['var(--font-pixel)', 'monospace'],
       },
+      transitionTimingFunction: {
+        cinematic: 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.3s ease-out',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0', transform: 'translateY(-6px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+      },
     },
   },
   plugins: [],
